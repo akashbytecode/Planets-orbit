@@ -96,6 +96,9 @@ def main():
 
     earth = Planet(-1 * Planet.AU, 0, 16, blue, 5.9742 * 10**24)
     earth.y_vel = 29.783 * 1000  # 29.783 km/s
+    
+    mars = Planet(-1.524 * Planet.AU, 0, 12, (188, 39, 50), 6.39 * 10**23)
+    mars.y_vel = 24.077 * 1000  # 24.077 km/s
 
     planets = [sun, earth]
 
