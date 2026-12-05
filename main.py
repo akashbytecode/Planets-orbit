@@ -93,6 +93,9 @@ def main():
 
     sun = Planet(0, 0, 30, yellow, 1.98892 * 10**30)
     sun.sun = True
+    
+    mercury = Planet(0.387 * Planet.AU, 0, 8, (80, 78, 81), 3.30 * 10**23)
+    mercury.y_vel = -47.4 * 1000  # 47.4 km/s
 
     earth = Planet(-1 * Planet.AU, 0, 16, blue, 5.9742 * 10**24)
     earth.y_vel = 29.783 * 1000  # 29.783 km/s
