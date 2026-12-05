@@ -43,7 +43,7 @@ class Planet:
                 b= b * self.scale + height / 2
                 updated_pts.append((a,b))
         
-            pygame.draw.lines(win, white, False, updated_pts, 2)
+            pygame.draw.lines(win, self.color, False, updated_pts, 2)
         
         radius = max(1, round(self.radius * self.scale / (250 / self.AU)))
         pygame.draw.circle(win, self.color, (x, y), radius)
